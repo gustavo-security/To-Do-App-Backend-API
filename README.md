@@ -1,4 +1,4 @@
-# 📝 To-Do API — Backend
+# To-Do API — Backend
 
 API REST desenvolvida em **Java com Spring Boot** para gerenciamento de tarefas (To-Do).  
 O projeto foi criado com foco em prática de **backend**, arquitetura REST e operações CRUD, de forma **independente de frontend**.
@@ -7,7 +7,7 @@ Esta API pode ser consumida por qualquer aplicação cliente (web, mobile, etc.)
 
 ---
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 - Criar tarefas
 - Listar todas as tarefas
@@ -18,7 +18,7 @@ Esta API pode ser consumida por qualquer aplicação cliente (web, mobile, etc.)
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **Java** — Linguagem principal
 - **Spring Boot** — Framework backend
@@ -28,7 +28,7 @@ Esta API pode ser consumida por qualquer aplicação cliente (web, mobile, etc.)
 
 ---
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```text
 src/
@@ -44,7 +44,7 @@ src/
 │       └── application.properties
 └── test/
 ```
-## 📌 Endpoints Principais
+## Endpoints Principais
 
 🔹 Criar tarefa
 ```http
@@ -63,7 +63,7 @@ PUT /tasks/{id}
 DELETE /tasks/{id}
 ```
 
-## ▶️ Como Executar o Projeto
+## Como Executar o Projeto
 
 1.	Clone o repositório:
   ```bash
@@ -87,7 +87,7 @@ mvn spring-boot:run
 http://localhost:8080
 ```
 
-## 🧪 Testando a API
+## Testando a API
 
 A API pode ser testada utilizando ferramentas como:
 	-	Postman
@@ -99,7 +99,7 @@ Exemplo de requisição:
 GET http://localhost:8080/tasks
 ```
 
-## 🧠 Conceitos Praticados
+## Conceitos Praticados
 
 - Arquitetura REST
 - CRUD (Create, Read, Update, Delete)
@@ -110,7 +110,7 @@ GET http://localhost:8080/tasks
 
 ---
 
-## 📌 Status do Projeto
+## Status do Projeto
 
 - ✔ Funcional<br>
 - 🚧 Em evolução
